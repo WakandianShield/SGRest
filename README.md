@@ -61,19 +61,83 @@ La interfaz React consume la API NestJS por HTTP y recibe actualizaciones con So
 <h2 align="center">Project Structure</h2>
 
 ```
-SGRest (vista del producto)
-├── SGRest-Frontend
-│   ├── src/app/             Integración de la interfaz
-│   ├── src/shared/          Recursos compartidos
-│   └── src/{menu,tables,kitchen,inventory,...}/
-└── SGRest-Backend
-    ├── prisma/migrations/   Evolución de la base de datos
-    ├── src/shared/          Infraestructura común
-    └── src/modules/         Módulos por área del negocio
-        └── auth/            Ejemplo de un módulo
-            ├── domain/
-            ├── application/
-            └── infrastructure/
+SGRest/
+│
+├── backend/
+│   ├── prisma/
+│   │   └── migrations/
+│   ├── .github/
+│   │   └── workflows/
+│   └── src/
+│      ├── shared/
+│      │   ├── guards/
+│      │   ├── decorators/
+│      │   ├── filters/
+│      │   ├── interceptors/
+│      │   ├── pipes/
+│      │   ├── exceptions/
+│      │   └── prisma/
+│      └── modules/
+│         ├── auth/
+│         │   ├── application/
+│         │   │   └── use-cases/
+│         │   ├── domain/
+│         │   │   ├── entities/
+│         │   │   ├── value-objects/
+│         │   │   ├── services/
+│         │   │   └── ports/
+│         │   └── infrastructure/
+│         │       ├── adapters/
+│         │       ├── persistence/
+│         │       └── controllers/
+│         │           └── dto/
+│         ├── tables/
+│         ├── orders/
+│         ├── kitchen/
+│         ├── payments/
+│         ├── inventory/
+│         ├── reservations/
+│         ├── analytics/
+│         ├── reports/
+│         ├── notifications/
+│         ├── users/
+│         └── feedback/
+│
+└── frontend/
+    ├── .github/
+    │   └── workflows/
+    └── src/
+       ├── app/
+       │   └── layouts/
+       ├── core/
+       │   ├── api/
+       │   ├── auth/
+       │   ├── socket/
+       │   ├── config/
+       │   └── errors/
+       ├── shared/
+       │   ├── components/
+       │   ├── hooks/
+       │   ├── services/
+       │   ├── styles/
+       │   ├── types/
+       │   ├── utils/
+       │   └── constants/
+       ├── orders/
+       ├── tables/
+       ├── kitchen/
+       ├── payments/
+       ├── reservations/
+       ├── analytics/
+       ├── reports/
+       ├── inventory/
+       └── admin/
+           ├── pages/
+           ├── components/
+           ├── hooks/
+           ├── services/
+           └── styles/
+ 
 ```
 
 <br />
