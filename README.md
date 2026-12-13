@@ -1,8 +1,6 @@
 <h1 align="center">SGRest</h1>
 
 <p align="center">SaaS para coordinar la operación diaria de un restaurante desde la web.
-  <br />
-  <a href="https://www.sgrest.app/">Ver SGRest</a>
 </p>
 
 <p align="center">
