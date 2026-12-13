@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white&style=plastic" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=plastic" alt="Vite" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=plastic" alt="NestJS" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=plastic" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=plastic" alt="PostgreSQL" />
@@ -43,7 +42,7 @@
 
 | Capa | Tecnología | Propósito |
 |---|---|---|
-| Interfaz | React, Vite, JavaScript y CSS | Pantallas para clientes y personal |
+| Interfaz | React, JavaScript (módulos nativos) y CSS | Pantallas para clientes y personal |
 | Servidor | NestJS y TypeScript | API y lógica de operación |
 | Tiempo real | Socket.IO | Actualizaciones entre servidor e interfaz |
 | Datos | PostgreSQL y Prisma | Persistencia y migraciones |
