@@ -1,15 +1,15 @@
 <h1 align="center">SGRest</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white&style=plastic" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=plastic" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&style=plastic" alt="CSS3" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=plastic" alt="NestJS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=plastic" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white&style=plastic" alt="React" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&style=plastic" alt="CSS3" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=plastic" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=plastic" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=plastic" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?logo=socketdotio&logoColor=white&style=plastic" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/Railway-0B0D0E?logo=railway&logoColor=white&style=plastic" alt="Railway" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?logo=socketdotio&logoColor=white&style=plastic" alt="Socket.IO" />
 </p>
 
 <p align="center">SaaS para coordinar la operación diaria de un restaurante desde la web.
