@@ -61,84 +61,67 @@ La interfaz React consume la API NestJS por HTTP y recibe actualizaciones con So
 
 <h2 align="center">Project Structure</h2>
 
-```
-SGRest/
-│
-├── backend/
-│   ├── prisma/
-│   │   └── migrations/
-│   ├── .github/
-│   │   └── workflows/
+Este repositorio público contiene la documentación. El código vive en dos repositorios privados independientes; el árbol muestra sus carpetas principales y usa `auth/` como ejemplo de la arquitectura del backend.
+
+```text
+├── SGRest/
+│   └── README.md
+├── SGRest-Frontend/
+│   ├── public/
+│   ├── scripts/
 │   └── src/
-│      ├── shared/
-│      │   ├── guards/
-│      │   ├── decorators/
-│      │   ├── filters/
-│      │   ├── interceptors/
-│      │   ├── pipes/
-│      │   ├── exceptions/
-│      │   └── prisma/
-│      └── modules/
-│         ├── auth/
-│         │   ├── application/
-│         │   │   └── use-cases/
-│         │   ├── domain/
-│         │   │   ├── entities/
-│         │   │   ├── value-objects/
-│         │   │   ├── services/
-│         │   │   └── ports/
-│         │   └── infrastructure/
-│         │       ├── adapters/
-│         │       ├── persistence/
-│         │       └── controllers/
-│         │           └── dto/
-│         ├── tables/
-│         ├── orders/
-│         ├── kitchen/
-│         ├── payments/
-│         ├── inventory/
-│         ├── reservations/
-│         ├── analytics/
-│         ├── reports/
-│         ├── notifications/
-│         ├── users/
-│         └── feedback/
-│
-└── frontend/
-    ├── .github/
-    │   └── workflows/
+│       ├── app/
+│       ├── auth/
+│       ├── menu/
+│       ├── tables/
+│       ├── kitchen/
+│       ├── waiter/
+│       ├── host/
+│       ├── cashier/
+│       ├── inventory/
+│       ├── reservations/
+│       ├── payments/
+│       ├── reports and analysis/
+│       ├── manager/
+│       ├── admin/
+│       ├── owner/
+│       ├── saas/
+│       └── shared/
+│           ├── components/
+│           ├── hooks/
+│           ├── services/
+│           └── styles/
+└── SGRest-Backend/
+    ├── prisma/
+    │   └── migrations/
     └── src/
-       ├── app/
-       │   └── layouts/
-       ├── core/
-       │   ├── api/
-       │   ├── auth/
-       │   ├── socket/
-       │   ├── config/
-       │   └── errors/
-       ├── shared/
-       │   ├── components/
-       │   ├── hooks/
-       │   ├── services/
-       │   ├── styles/
-       │   ├── types/
-       │   ├── utils/
-       │   └── constants/
-       ├── orders/
-       ├── tables/
-       ├── kitchen/
-       ├── payments/
-       ├── reservations/
-       ├── analytics/
-       ├── reports/
-       ├── inventory/
-       └── admin/
-           ├── pages/
-           ├── components/
-           ├── hooks/
-           ├── services/
-           └── styles/
- 
+        ├── shared/
+        └── modules/
+            ├── analytics/
+            ├── auth/
+            │   ├── application/
+            │   │   └── use-cases/
+            │   ├── domain/
+            │   │   ├── entities/
+            │   │   ├── ports/
+            │   │   ├── services/
+            │   │   └── value-objects/
+            │   └── infrastructure/
+            │       ├── controllers/
+            │       ├── adapters/
+            │       ├── gateways/
+            │       └── persistence/
+            ├── feedback/
+            ├── inventory/
+            ├── kitchen/
+            ├── notifications/
+            ├── orders/
+            ├── payments/
+            ├── reports/
+            ├── reservations/
+            ├── saas/
+            ├── tables/
+            └── users/
 ```
 
 <br />
