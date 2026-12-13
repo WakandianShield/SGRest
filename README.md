@@ -1,5 +1,10 @@
 <h1 align="center">SGRest</h1>
 
+<p align="center">SaaS para coordinar la operación diaria de un restaurante desde la web.
+  <br />
+  <a href="https://www.sgrest.app/">Ver SGRest</a>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=plastic" alt="NestJS" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=plastic" alt="JavaScript" />
@@ -10,11 +15,6 @@
   <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=plastic" alt="Prisma" />
   <img src="https://img.shields.io/badge/Railway-0B0D0E?logo=railway&logoColor=white&style=plastic" alt="Railway" />
   <img src="https://img.shields.io/badge/Socket.IO-010101?logo=socketdotio&logoColor=white&style=plastic" alt="Socket.IO" />
-</p>
-
-<p align="center">SaaS para coordinar la operación diaria de un restaurante desde la web.
-  <br />
-  <a href="https://www.sgrest.app/">Ver SGRest</a>
 </p>
 
 <br />
